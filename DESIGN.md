@@ -1,7 +1,7 @@
 ---
 version: alpha
-name: Tech Date
-description: "Sistema de design da Tech Date, a agenda do ecossistema tech brasileiro. Uma interface clara e comunitária: fundo Sand (#F7F3EA) no lugar do branco puro, Azul #2E4BFF como única cor de ação, títulos em League Spartan com espaçamento negativo, corpo em Inter e dados em JetBrains Mono. A assinatura é a Grade Viva — células azuis a 40% e um nó azul sólido que marca o que está acontecendo agora —, repetida em selos circulares de categoria, no botão redondo de seta e num rabisco azul feito à mão no canto das peças."
+name: Meets
+description: "Sistema de design da Meets, a agenda do ecossistema tech brasileiro. Uma interface clara e comunitária: fundo Sand (#F7F3EA) no lugar do branco puro, Azul #2E4BFF como única cor de ação, títulos em League Spartan com espaçamento negativo, corpo em Inter e dados em JetBrains Mono. A assinatura é a Grade Viva — células azuis a 40% e um nó azul sólido que marca o que está acontecendo agora —, repetida em selos circulares de categoria, no botão redondo de seta e num rabisco azul feito à mão no canto das peças. O logo é a palavra meets com um grifo de marca-texto azul atrás."
 
 colors:
   primary: "#2E4BFF"
@@ -417,12 +417,24 @@ components:
     size: 52px
   wordmark:
     backgroundColor: "{colors.sand}"
-    textColor: "{colors.primary}"
-    width: 96px
+    textColor: "{colors.ink}"
+    width: 80px
+  wordmark-highlight:
+    backgroundColor: "{colors.primary-40}"
   wordmark-on-deep:
     backgroundColor: "{colors.primary-deep}"
     textColor: "{colors.white}"
-    width: 96px
+    width: 80px
+  wordmark-highlight-on-dark:
+    backgroundColor: "{colors.primary}"
+  monogram:
+    backgroundColor: "{colors.sand}"
+    textColor: "{colors.ink}"
+    size: 48px
+  monogram-on-dark:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.white}"
+    size: 48px
   squiggle:
     textColor: "{colors.primary}"
   text-input:
@@ -500,28 +512,28 @@ components:
     textColor: "{colors.white}"
 ---
 
-# Tech Date · DESIGN.md
+# Meets · DESIGN.md
 
-Sistema de design da Tech Date para interfaces (site, plataforma, e-mail), redes sociais e materiais impressos. Os tokens no topo do arquivo são os valores oficiais; o texto explica quando e como usar cada um. Os títulos das seções principais seguem a especificação [DESIGN.md](https://github.com/google-labs-code/design.md) em inglês, para que ferramentas e agentes de IA encontrem cada parte; o conteúdo está em português.
+Sistema de design da Meets para interfaces (site, plataforma, e-mail), redes sociais e materiais impressos. Os tokens no topo do arquivo são os valores oficiais; o texto explica quando e como usar cada um. Os títulos das seções principais seguem a especificação [DESIGN.md](https://github.com/google-labs-code/design.md) em inglês, para que ferramentas e agentes de IA encontrem cada parte; o conteúdo está em português.
 
-> **Fontes:** Brand Book Tech Date v1.1 e Icon & Visual System v1.1 (setembro de 2026) e o site do manual (`index.html` e `icon-system.html`). Onde o manual ainda não cobre algo — formulários, calendário da plataforma, cartão de evento —, a proposta está marcada como **derivada** e segue as mesmas regras.
+> **Fontes:** Brand Book Meets v2.0 e Icon & Visual System v2.0 (dezembro de 2026) e o site do manual (`index.html` e `icon-system.html`). Onde o manual ainda não cobre algo — formulários, calendário da plataforma, cartão de evento —, a proposta está marcada como **derivada** e segue as mesmas regras.
 
-> **Direitos de uso:** © 2026 Tech Date. Todos os direitos reservados. Documento público apenas para consulta — os tokens e as regras servem para quem trabalha com a marca; o nome, o logo, o símbolo Grade Viva, os ícones e as peças não podem ser usados sem autorização por escrito (ver `LICENSE.md`). Pessoas, parceiros, eventos, perfis e e-mails citados nos exemplos são fictícios.
+> **Direitos de uso:** © 2026 Meets. Todos os direitos reservados. Documento público apenas para consulta — os tokens e as regras servem para quem trabalha com a marca; o nome, o logo, o símbolo Grade Viva, os ícones e as peças não podem ser usados sem autorização por escrito (ver `LICENSE.md`). Pessoas, parceiros, eventos, perfis e e-mails citados nos exemplos são fictícios.
 
 ## Overview
 
-A Tech Date é a agenda do ecossistema tech brasileiro: eventos, cursos, vagas, comunidades e hackathons, conferidos e reunidos num só lugar. O design traduz isso numa ideia só, **a grade viva**: uma agenda organizada (células azuis a 40%) com algo sempre acontecendo agora (um nó azul sólido). Essa ideia está no símbolo, nos calendários, nos marcadores de progresso e até na estampa das camisetas.
+A Meets é a agenda do ecossistema tech brasileiro: eventos, cursos, vagas, comunidades e hackathons, conferidos e reunidos num só lugar. O design traduz isso numa ideia só, **a grade viva**: uma agenda organizada (células azuis a 40%) com algo sempre acontecendo agora (um nó azul sólido). Essa ideia está no símbolo, nos calendários, nos marcadores de progresso e até na estampa das camisetas. O logo conta a mesma história com outro gesto: o nome grifado de marca-texto, como quem marca na agenda o evento que quer ir.
 
 A interface é clara, comunitária e direta. O fundo padrão é **Sand** (`{colors.sand}`), um creme quente no lugar do branco puro. O **Azul** (`{colors.primary}`) é a única cor de ação. Títulos em **League Spartan**, pesados e com espaçamento negativo, dão presença; **Inter** carrega a leitura; **JetBrains Mono** marca tudo o que é dado — datas, horários, locais, categorias, preços — com um sotaque pontual de código.
 
 Duas linguagens convivem no sistema:
 
 - **Social (a base de tudo):** fundos lisos (Sand, Branco, Ink ou Azul profundo), um selo circular de categoria no topo, um botão redondo de seta como chamada para ação e um rabisco azul feito à mão num canto. Vale para interface, posts, stories, destaques, feed e crachás.
-- **Técnica (o tempero):** grade de pontos, cantos de câmera (viewfinder), texto de terminal (`$ tech-date --agenda outubro`) e numeração 01, 02, 03 quando existe ordem de verdade. No máximo **um** desses elementos por peça digital; mais liberdade no mundo físico — palco, backdrop, cordão, camisetas e bottons —, onde a marca precisa chamar atenção de longe.
+- **Técnica (o tempero):** grade de pontos, cantos de câmera (viewfinder), texto de terminal (`$ meets --agenda outubro`) e numeração 01, 02, 03 quando existe ordem de verdade. No máximo **um** desses elementos por peça digital; mais liberdade no mundo físico — palco, backdrop, cordão, camisetas e bottons —, onde a marca precisa chamar atenção de longe.
 
-**Personalidade:** curiosa, parceira, direta, bem-humorada na medida e confiável. Se a Tech Date fosse gente, seria aquela amiga dev que sempre sabe o que está rolando na cidade — e te chama para ir junto. A interface nunca é fria nem elitista: todo termo técnico vem acompanhado de uma explicação curta.
+**Personalidade:** curiosa, parceira, direta, bem-humorada na medida e confiável. Se a Meets fosse gente, seria aquela amiga dev que sempre sabe o que está rolando na cidade — e te chama para ir junto. A interface nunca é fria nem elitista: todo termo técnico vem acompanhado de uma explicação curta.
 
-**Teste de reconhecimento:** tampando o logo e o @, a peça ainda precisa ser da Tech Date — creme e azul, selo redondo, título em League Spartan, dado em mono, seta azul e rabisco no canto.
+**Teste de reconhecimento:** tampando o logo e o @, a peça ainda precisa ser da Meets — creme e azul, selo redondo, título em League Spartan, dado em mono, seta azul e rabisco no canto.
 
 **Características principais:**
 
@@ -550,7 +562,7 @@ Toda variação sai de uma das cinco cores com transparência. Os valores sólid
 
 | Token | Valor | Origem | Uso |
 |---|---|---|---|
-| `{colors.primary-40}` | #2E4BFF66 | Azul 40% | Células da Grade Viva e dias com evento. Continua azul até sobre fundo azul (contraste tonal). |
+| `{colors.primary-40}` | #2E4BFF66 | Azul 40% | Células da Grade Viva, dias com evento e o grifo do logo em fundo claro. Continua azul até sobre fundo azul (contraste tonal). |
 | `{colors.primary-tint}` | #E5E4EC | Azul 9% sobre Sand | Caixa "o que é isso?", fundos suaves de destaque |
 | `{colors.primary-tint-white}` | #ECEFFF | Azul 9% sobre Branco | Dias do calendário sem evento |
 | `{colors.primary-40-white}` | #ABB7FF | Azul 40% sobre Branco | Dias com evento em calendários de interface |
@@ -564,7 +576,7 @@ Toda variação sai de uma das cinco cores com transparência. Os valores sólid
 | `{colors.ink-raised}` | #1F1F22 | Branco 8% sobre Ink | Painéis e botões dentro de seções Ink |
 | `{colors.deep-raised}` | #1719CB | Branco 8% sobre Azul profundo | Painéis dentro de seções Azul profundo |
 
-> **Ajuste de acessibilidade.** O manual publicado usa Ink 54% e Branco 55% nas legendas. Em texto pequeno isso fica abaixo do mínimo WCAG AA (4,1:1 sobre Sand e 3,9:1 sobre Azul profundo). Este documento sobe para **Ink 62%** (5,4:1 sobre Sand) e **Branco 70%** (5,8:1 sobre Azul profundo).
+> **Ajuste de acessibilidade.** As legendas usam **Ink 62%** (5,4:1 sobre Sand) e **Branco 70%** (5,8:1 sobre Azul profundo), no site e neste documento. Não clareie além disso: com Ink 54% e Branco 55%, como era antes da v2.0, o texto pequeno fica abaixo do mínimo WCAG AA (4,1:1 e 3,9:1).
 
 ### Contraste
 
@@ -597,9 +609,9 @@ Toda variação sai de uma das cinco cores com transparência. Os valores sólid
 Pilhas com alternativas, para o caso de a fonte não carregar:
 
 ```css
---td-fonte-titulo: "League Spartan", "Futura", "Avenir Next", sans-serif;
---td-fonte-texto: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
---td-fonte-dados: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+--meets-fonte-titulo: "League Spartan", "Futura", "Avenir Next", sans-serif;
+--meets-fonte-texto: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+--meets-fonte-dados: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
 ```
 
 As três estão no Google Fonts:
@@ -764,7 +776,7 @@ Em 24px ou menos, use a versão **tamanho pequeno**: moldura 39 × 38 com traço
 
 ### Navegação
 
-**`topbar`** — Barra superior fixa com 60px de altura. Fundo `{colors.sand}` a 92% com `backdrop-filter: blur(12px)` e borda inferior 1px `{colors.hairline-soft}`. À esquerda, o logo (`{component.wordmark}` com 24px de corpo) e o seletor de área (`{component.segmented-control-active}`); à direita, a seção atual (número em pílula Azul + nome em `{typography.label-mono}`) e o botão "Seções".
+**`topbar`** — Barra superior fixa com 60px de altura. Fundo `{colors.sand}` a 92% com `backdrop-filter: blur(12px)` e borda inferior 1px `{colors.hairline-soft}`. À esquerda, o logo (`{component.wordmark}` com 30px de corpo, 86px de largura) e o seletor de área (`{component.segmented-control-active}`); à direita, a seção atual (número em pílula Azul + nome em `{typography.label-mono}`) e o botão "Seções".
 
 **`segmented-control-active`** — Seletor em pílula. Trilho com 3px de respiro em Ink 7% (`{colors.hairline-soft}`); item ativo branco com `box-shadow: 0 1px 3px rgba(11, 11, 15, 0.12)`; itens inativos em `{colors.ink-muted}`.
 
@@ -826,9 +838,13 @@ Fora de listas filtradas por categoria, o cartão leva um `{component.seal-categ
 
 ### Marca
 
-**`symbol-grade-viva`** / **`symbol-grade-viva-on-dark`** — O símbolo (ver Shapes). `textColor` é a cor da moldura e dos pinos; células e nó continuam azuis em qualquer fundo. Tamanho mínimo: 16px, usando a versão "tamanho pequeno" até 24px.
+**`symbol-grade-viva`** / **`symbol-grade-viva-on-dark`** — O símbolo do sistema visual (ver Shapes): monta calendários, padrões, crachás e merch. Não substitui o logo; onde o nome não cabe, use `{component.monogram}`. `textColor` é a cor da moldura e dos pinos; células e nó continuam azuis em qualquer fundo. Tamanho mínimo: 16px, usando a versão "tamanho pequeno" até 24px.
 
-**`wordmark`** / **`wordmark-on-deep`** — Logo oficial em League Spartan 800, definido em setembro de 2026: "&lt;tech&gt;" pequeno (peso 700, 52% do tamanho) acima de "d▢te", com o símbolo em contorno ocupando o lugar do "a" (lado de 0,571em). É a única versão do logo — não existe variante em linha nem empilhada; onde ele não couber (foto de perfil, ícone de app, favicon), use `{component.symbol-grade-viva}` sozinho. Largura mínima: 96px na tela, 25mm impresso. Área de proteção: a altura do ícone do "a" livre em todos os lados. Versões: Azul sobre Sand (padrão), Azul sobre Branco, Branco sobre Ink e Branco sobre Azul profundo — nunca sobre o Azul #2E4BFF.
+**`wordmark`** / **`wordmark-on-deep`** — Logo oficial, definido em dezembro de 2026: "meets" em minúsculas, numa linha só, em League Spartan 800 com espaçamento de -0.012em, e um **grifo** de marca-texto azul por trás da metade de baixo das letras. Sobre Sand (padrão) e Branco, letras em Ink e grifo em Azul a 40% (`{component.wordmark-highlight}`); sobre Ink e Azul profundo, letras em Branco e grifo em Azul 100% (`{component.wordmark-highlight-on-dark}`). Nunca sobre o Azul #2E4BFF: o grifo some. Largura mínima: 80px na tela, 20mm impresso. Área de proteção: a altura do "m" livre em todos os lados, contando a partir das pontas do grifo. O desenho está em curvas (SVG) e pode ser copiado na seção 06 do Brand Book.
+
+**Construção do logo**, em proporção do corpo da letra (1em) e com a linha de base em zero: letras de 0,42em de altura (o "t" chega a 0,58em); grifo de 2,87em de largura por cerca de 0,44em de altura, começando 0,15em antes do "m" e terminando 0,18em depois do "s"; sobe por volta de 2° para a direita; cantos irregulares, mais abertos embaixo à esquerda e em cima à direita. O logo inteiro mede 2,87 × 0,73em.
+
+**`monogram`** / **`monogram-on-dark`** — Versão reduzida: o "m" com o mesmo grifo, para onde o nome não cabe — foto de perfil, ícone de app e aba do navegador. Em ícones de app e avatares, o "m" fica centralizado e ocupa 46% da largura; de 16 a 32px, sobe para 68%. Tamanho mínimo: 16px na tela, 6mm impresso.
 
 **`squiggle`** — O rabisco: traço contínuo de 1,6px na interface (cerca de 6px no canvas de 1080px), pontas e junções redondas, sempre `{colors.primary}`. Sai de um canto — em posts, o oposto ao botão de seta — e nunca cruza texto. Há cinco desenhos oficiais: laço, onda, trilhos, seta desenhada e onda simples.
 
@@ -857,23 +873,23 @@ Fora de listas filtradas por categoria, o cartão leva um `{component.seal-categ
 - Explique todo termo técnico em uma frase simples, com `{component.definition-callout}` ou na própria legenda.
 - Mantenha as células do símbolo sempre Azul a 40% e o nó sempre Azul 100%, em qualquer fundo.
 - Aplique o rabisco sempre em Azul, saindo de um canto, sem cobrir texto.
-- Deixe livre em volta do logo pelo menos a altura do ícone que substitui o "a".
+- Deixe livre em volta do logo pelo menos a altura do "m".
 - Sinalize conteúdo pago ("parceria paga") e mostre a faixa salarial em toda vaga.
-- Faça o teste de reconhecimento em qualquer peça nova: sem o logo, ainda parece Tech Date?
+- Faça o teste de reconhecimento em qualquer peça nova: sem o logo, ainda parece Meets?
 
 ### Don't
 
 - Não crie cores fora das cinco, não use preto puro (#000000) e não use gradiente.
-- Não coloque o símbolo nem texto Azul sobre o Azul #2E4BFF: o nó some. Use Azul profundo.
+- Não coloque o logo, o símbolo nem texto Azul sobre o Azul #2E4BFF: o grifo e o nó somem. Use Azul profundo.
 - Não use Azul sobre Ink em textos menores que 24px (3,3:1).
-- Não estique, gire, incline, contorne ou aplique sombra no logo; não mude a cor do nó nem redesenhe o logo com outra fonte.
+- Não estique, gire, incline, contorne ou aplique sombra no logo; não mude a cor do grifo ou do nó, não passe o grifo na frente das letras e não redesenhe o logo com outra fonte.
 - Não escreva títulos em CAIXA ALTA nem use JetBrains Mono em texto longo.
 - Não centralize textos (exceto em bottons e adesivos) e não use mais de três tamanhos de texto numa peça.
 - Não coloque sombra em botões, selos, tags, textos ou na arte dos posts.
 - Não use mais de um elemento da linguagem técnica (pontos, cantos de câmera, terminal, numeração) por peça digital.
 - Não use a grade de pontos em fundo claro nem em posts.
 - Não deixe dois posts de mesmo fundo encostados no feed.
-- Não coloque o logo de um parceiro maior que o da Tech Date, não cole os logos sem respiro e não funda as duas marcas num logo só.
+- Não coloque o logo de um parceiro maior que o da Meets, não cole os logos sem respiro e não funda as duas marcas num logo só.
 - Não use logo grande no meio de camisetas.
 - Não escreva "disruptivo", "sinergia", "alavancar", "ninja", "rockstar", "imperdível" ou "game changer".
 
@@ -908,7 +924,7 @@ Fora de listas filtradas por categoria, o cartão leva um `{component.seal-categ
 
 O Icon & Visual System tem uma matriz de **6 estilos × 6 combinações de cor**; fora dela, a versão não existe.
 
-- **Estilos:** contorno (principal) · preenchido (moldura cheia; as células viram recortes na cor do fundo a 50% e o nó ganha um anel da cor do fundo — única exceção à regra das células azuis) · reduzido (sem moldura: três células, linha e nó) · circular (dentro de um círculo) · quadrado (dentro de um quadrado com raio de 25%) · tamanho pequeno (≤ 24px).
+- **Estilos:** contorno (principal) · preenchido (moldura cheia; as células viram recortes na cor do fundo a 50% e o nó ganha um anel da cor do fundo — única exceção à regra das células azuis) · reduzido (sem moldura: três células, linha e nó) · circular (dentro de um círculo, para selos e bottons) · quadrado (dentro de um quadrado com raio de 25%) · tamanho pequeno (≤ 24px).
 - **Combinações:** Primária (moldura Azul sobre Sand) · Clara (Azul sobre Branco) · Sóbria (Ink sobre Sand) · Negativa (Branco sobre Ink) · Profunda (Branco sobre Azul profundo) · Elétrica (Azul sobre Ink, só a partir de 48px).
 
 ### Elementos gráficos de apoio
@@ -930,7 +946,7 @@ O Icon & Visual System tem uma matriz de **6 estilos × 6 combinações de cor**
 | S1 | Botão de seta | Chamada para ação; um por peça |
 | S2 | Seta de linha | Liga informações: de → para, hoje → amanhã |
 | S3 | Seta desenhada | Aponta um detalhe dentro de post ou story |
-| S4 | Colchetes | `< ● >`, o sotaque de código herdado do antigo &lt;tech&gt; |
+| S4 | Colchetes | `< ● >`, o sotaque de código herdado do primeiro logo |
 
 ## Social & Print
 
@@ -939,7 +955,7 @@ O Icon & Visual System tem uma matriz de **6 estilos × 6 combinações de cor**
 | # | Parte | Especificação no canvas de 1080px |
 |---|---|---|
 | 1 | Selo de categoria | 135px, canto superior esquerdo, a 80px das bordas |
-| 2 | Logo | Canto superior direito, cerca de 100px de altura; nunca maior que o selo |
+| 2 | Logo | Canto superior direito, cerca de 215px de largura; nunca mais alto que o selo |
 | 3 | Data em destaque | Quando a data é a notícia: dia em `{typography.social-number}` Azul, mês em League Spartan 700 80px e dia da semana em mono |
 | 4 | Tag | `{typography.social-tag}` em Azul: categoria · formato · preço |
 | 5 | Título | `{typography.social-title}`, até três linhas; uma palavra pode ir em Azul |
@@ -965,19 +981,19 @@ Arquivo de story em Sand com um círculo de 660px no centro (`{component.highlig
 
 ### Perfil
 
-Foto de perfil com o símbolo em contorno Azul sobre Sand e anel Azul. Bio: "A agenda do ecossistema tech brasileiro. Eventos, cursos, vagas, comunidades e hackathons — conferidos um por um." Feed montado com a regra do tabuleiro.
+Perfil oficial: @meetsbrasil, com o nome "Meets | Eventos de tecnologia". Foto com o "m" grifado sobre Sand (`{component.monogram}`) e anel Azul. Bio: "Eventos de tecnologia, inovação e empreendedorismo pelo Brasil. Tem sempre gente se encontrando: a gente te mostra onde." Feed montado com a regra do tabuleiro.
 
 ### Embaixadores
 
 - **Credencial digital:** 85,6 × 54mm (tamanho de cartão), fundo Sand, avatar com anel Azul e o selinho do megafone, cargo em mono Azul, nome em League Spartan 700, ID em mono e QR.
-- **Selo oficial:** círculo branco com o texto "EMBAIXADORA OFICIAL · TECH DATE" em mono ao redor e centro Azul com megafone branco.
+- **Selo oficial:** círculo branco com o texto "EMBAIXADORA OFICIAL · MEETS" em mono ao redor e centro Azul com megafone branco.
 - **Moldura de foto:** anel Azul com o selinho do megafone no canto.
 - **Assinatura local:** a cidade vai numa etiqueta em mono (pílula Azul ou Ink) ao lado do logo — nunca dentro dele.
 
 ### Parceiros
 
 - **Assinatura com divisória** para eventos em conjunto e **assinatura com "×"** para posts de parceria: mesma altura visual e respiro de 1x de cada lado.
-- **Faixa de apoio:** "realização" (Tech Date) + "apoio" (parceiros em uma cor só, mesma altura, na ordem do contrato), em banners, backdrops e rodapés.
+- **Faixa de apoio:** "realização" (Meets) + "apoio" (parceiros em uma cor só, mesma altura, na ordem do contrato), em banners, backdrops e rodapés.
 
 ### Eventos físicos
 
@@ -986,7 +1002,7 @@ Foto de perfil com o símbolo em contorno Azul sobre Sand e anel Azul. Bio: "A a
   - `{component.badge-ambassador}`: frente Azul profundo com selo branco e a etiqueta "pode me perguntar sobre a agenda"; verso Sand com o roteiro do dia.
   - `{component.badge-staff}`: frente Ink com "Staff" gigante em Azul e faixa Azul na base; verso Branco com contatos rápidos e código de conduta.
   - Num crachá de 100mm: cargo em League Spartan 800 com ≈12mm, nome em 700 com ≈9mm (legível a 2 metros), detalhes em Inter com ≈4mm, ID em mono com ≈3mm.
-- **Cordão:** 2cm, Azul, com "tech date · salva a data" em mono branco.
+- **Cordão:** 2cm, Azul, com "meets · salva a data" em mono branco. Sobre faixa #2E4BFF o nó do símbolo some: use o símbolo dentro de um círculo branco, no cordão e na faixa do crachá de staff.
 - **Backdrop (step and repeat):** 3 × 2m, Azul profundo com grade de pontos; logo branco e símbolo alternados em diagonal.
 - **Banner roll-up:** 85 × 200cm, Sand: logo no topo, selo, título, grade viva, QR com "aponte a câmera" e apoio só na base.
 - **Sinalização:** placas A3 (Ink ou Sand) e displays de mesa A6. De longe, só três coisas: logo, uma frase e uma seta. Letras com pelo menos 2,5cm de altura para cada metro de distância de leitura.
@@ -1022,7 +1038,7 @@ O tom de voz — o jeito como a marca escreve — faz parte do design. Na interf
 |---|---|---|
 | Celular pequeno | ≤ 360px | Botão "Seções" só com ícone; combinações de cor em 1 coluna |
 | Celular | 361–600px | Cartões, posts e stories em 1 coluna; seletor de área vai para dentro do menu (≤ 560px); crachás em 1 coluna (≤ 520px) |
-| Tablet | 601–1040px | Posts, stories e bottons em 2 colunas; cartões de 3 colunas empilham até 980px; seção atual some da barra (≤ 900px) |
+| Tablet | 601–1040px | Posts em 2 colunas; stories em 2 colunas (≤ 980px); bottons em 5 por linha; cartões de 3 colunas empilham até 980px; seção atual some da barra (≤ 900px) |
 | Notebook | 1041–1439px | Grades completas (4 posts, 4 stories, 6 ícones); menu em gaveta |
 | Desktop | ≥ 1440px | Menu lateral fixo de 284px |
 | Monitor grande | ≥ 1680px | Contêiner de 1320px |
@@ -1031,10 +1047,13 @@ O tom de voz — o jeito como a marca escreve — faz parte do design. Na interf
 ### Como os blocos se reorganizam
 
 - **Posts:** 4 → 2 colunas (≤ 1040px) → 1 (≤ 560px). O carrossel vira rolagem lateral com encaixe por card.
-- **Stories:** 4 → 2 (≤ 1040px) → 1 (≤ 600px), com o celular limitado a 290px de largura.
-- **Paleta:** 5 colunas → linhas com cor à esquerda (≤ 980px) → empilhado (≤ 480px).
+- **Capa:** logo e calendário lado a lado → empilhados, com o logo maior (≤ 700px).
+- **Stories:** 4 → 2 (≤ 980px) → 1 (≤ 600px), com o celular limitado a 290px de largura.
+- **Paleta:** 5 colunas → linhas com cor à esquerda (≤ 1100px) → empilhado (≤ 480px).
+- **Hierarquia e escala tipográfica:** lado a lado → empilhadas (≤ 1100px); no celular, a medida desce para baixo da amostra (≤ 480px).
+- **Bottons:** 5 por linha → 2 (≤ 680px).
 - **Ícones de categoria:** 6 → 3 (≤ 900px) → 2 (≤ 420px). **Destaques:** 8 → 4 (≤ 900px) → 3 (≤ 440px).
-- **Tabelas largas** (matriz do símbolo, escala tipográfica) rolam dentro do próprio quadro; a página nunca rola na horizontal.
+- **Tabelas largas** (matriz do símbolo) rolam dentro do próprio quadro; a página nunca rola na horizontal.
 - **Cartões vizinhos** mantêm os botões alinhados na base em qualquer largura.
 
 ### Tipografia fluida
@@ -1051,7 +1070,7 @@ O tom de voz — o jeito como a marca escreve — faz parte do design. Na interf
 ### Área de toque
 
 - Mínimo de 44 × 44px na plataforma. `{component.button-arrow}` tem 52px; `{component.button-primary}`, 48px; campos, 48px.
-- As pílulas utilitárias do manual (≈32px de altura) servem para desktop; em telas de toque, suba para 44px.
+- As pílulas utilitárias do manual têm ≈32px de altura no computador e sobem para 44px em telas de toque (`@media (pointer: coarse)`).
 - Respeite `env(safe-area-inset-*)` em barras fixas e no aviso.
 
 ## Iteration Guide
@@ -1066,11 +1085,10 @@ O tom de voz — o jeito como a marca escreve — faz parte do design. Na interf
 
 ## Known Gaps
 
-- **Arquivos do logo ainda não exportados.** O logo é montado com texto em League Spartan 800 mais o SVG do símbolo. Os arquivos finais em curvas (SVG e PNG, nas quatro versões de fundo) ainda precisam ser gerados.
-- **@ oficial do Instagram não definido.** As peças de exemplo usam @techdatebr apenas como ilustração.
+- **Arquivos do logo para gráfica.** O logo já está em curvas (SVG), com um botão de copiar para cada versão de fundo na seção 06 do Brand Book. Faltam os arquivos em PNG e PDF.
+- **Domínio e registro da marca.** O @ oficial é @meetsbrasil. O endereço meetsbrasil.com.br aparece nas peças como exemplo: falta confirmar se o domínio está livre e consultar o nome no INPI.
 - **Sem cores de estado.** A paleta não tem vermelho, verde ou amarelo. Proposta até haver decisão: sucesso em Azul com ícone check; erro em Ink com ícone "x" e mensagem que explica como resolver; atenção com `{component.tag-ink}`. Criar cores semânticas quebra a regra das cinco cores e precisa de aprovação.
 - **Modo escuro de interface não definido.** As seções Ink e Azul profundo e os tokens `-on-dark` são o ponto de partida.
 - **Movimento sem tokens.** O site do manual usa 150ms em trocas de cor, 200ms no aviso e 280ms na gaveta, com `ease`, e respeita `prefers-reduced-motion`.
 - **Formulários, calendário da plataforma e cartão de evento** são derivados deste documento; ainda não existem no Brand Book.
 - **Fotografia, ilustração e gráficos de dados** não foram definidos; os exemplos usam avatares com iniciais e nenhuma foto.
-- **Legendas do manual publicado** usam Ink 54% e Branco 55%, abaixo do mínimo AA; este documento corrige para 62% e 70%.

@@ -1,16 +1,16 @@
-# Tech Date · Marca
+# Meets · Marca
 
-Resumo da identidade da **Tech Date**, plataforma de divulgação de eventos de tecnologia, inovação e empreendedorismo do Brasil. Os documentos completos estão em [`index.html`](index.html) (Brand Book) e [`icon-system.html`](icon-system.html) (Icon & Visual System); os mesmos valores em formato de tokens estão em [`DESIGN.md`](DESIGN.md).
+Resumo da identidade da **Meets**, plataforma de divulgação de eventos de tecnologia, inovação e empreendedorismo do Brasil. Os documentos completos estão em [`index.html`](index.html) (Brand Book) e [`icon-system.html`](icon-system.html) (Icon & Visual System); os mesmos valores em formato de tokens estão em [`DESIGN.md`](DESIGN.md).
 
-> © 2026 Tech Date. Todos os direitos reservados. Documento público **apenas para consulta** — veja [LICENSE.md](LICENSE.md).
+> © 2026 Meets. Todos os direitos reservados. Documento público **apenas para consulta** — veja [LICENSE.md](LICENSE.md).
 
-**Versão 1.1 · setembro de 2026.**
+**Versão 2.0 · dezembro de 2026.**
 
 ---
 
 ## O projeto em uma frase
 
-No ecossistema tech brasileiro tem sempre algo acontecendo. A Tech Date te conta o quê, quando e onde.
+No ecossistema tech brasileiro tem sempre algo acontecendo. A Meets te conta o quê, quando e onde.
 
 A plataforma junta numa agenda só o que hoje está espalhado em grupos de WhatsApp, perfis de comunidade e sites de empresa. A gente encontra, confere e publica — com data, local, preço e link certinhos.
 
@@ -20,9 +20,10 @@ A plataforma junta numa agenda só o que hoje está espalhado em grupos de Whats
 
 ## Nome
 
-- **Tech Date** — nome atual, a partir de setembro de 2026. Antes: Calendário Tech.
-- "Date", em inglês, quer dizer **data** e também **encontro**. É o que a marca faz: marca a data e junta as pessoas.
-- Sempre escrito com as duas palavras separadas e iniciais maiúsculas: Tech Date.
+- **Meets** — nome atual, a partir de dezembro de 2026. Antes: Tech Date (setembro a dezembro de 2026) e Calendário Tech (até agosto de 2026).
+- Em inglês, *meet* é encontrar, e *meets* são os **encontros**. É o que a plataforma entrega: o próximo meetup, a próxima conferência, a próxima comunidade.
+- No texto, uma palavra só, com inicial maiúscula e no feminino: a Meets, da Meets. Só no logo o nome aparece todo em minúsculas.
+- Perfil oficial nas redes: **@meetsbrasil**.
 
 ## Propósito, missão e visão
 
@@ -40,15 +41,15 @@ A plataforma junta numa agenda só o que hoje está espalhado em grupos de Whats
 
 ## Posicionamento
 
-Para **quem quer entrar ou crescer na tecnologia no Brasil**, a Tech Date é **a agenda que junta eventos, cursos, vagas e comunidades num lugar só**. Diferente de grupos soltos e portais de empresa, a gente **confere cada informação e explica tudo em linguagem simples**.
+Para **quem quer entrar ou crescer na tecnologia no Brasil**, a Meets é **a agenda que junta eventos, cursos, vagas e comunidades num lugar só**. Diferente de grupos soltos e portais de empresa, a gente **confere cada informação e explica tudo em linguagem simples**.
 
-| A Tech Date é | A Tech Date não é |
+| A Meets é | A Meets não é |
 | --- | --- |
 | Uma agenda com curadoria: alguém escolheu e conferiu o que está ali | Portal de notícias sobre o mercado de tecnologia |
 | Uma ponte entre comunidade e oportunidade | Plataforma de venda de ingressos |
 | Um guia para quem está começando e não sabe por onde ir | Vitrine de patrocinador disfarçada de conteúdo |
 
-**Personalidade:** se a Tech Date fosse gente, seria aquela amiga dev que sempre sabe o que está rolando na cidade — e te chama para ir junto. Curiosa, parceira, direta, bem-humorada na medida e confiável.
+**Personalidade:** se a Meets fosse gente, seria aquela amiga dev que sempre sabe o que está rolando na cidade — e te chama para ir junto. Curiosa, parceira, direta, bem-humorada na medida e confiável.
 
 ## Tom de voz
 
@@ -68,14 +69,15 @@ O Brand Book traz exemplos lado a lado de *como falamos* e *como não falamos* e
 
 ### Logo
 
-- **Logo oficial: "Tag + data"** — `<tech>` pequeno em cima e "d▢te" grande embaixo, com o símbolo Grade Viva no lugar do "a". Definido em setembro de 2026.
-- É a **única versão** do logo: não existe variante em linha nem empilhada.
-- Uma versão para cada fundo: azul sobre Sand (padrão), azul sobre branco, branco sobre Ink e branco sobre Azul profundo. Nunca sobre o azul #2E4BFF.
-- Área de proteção: a altura do ícone livre em todos os lados. Largura mínima de 96 px na tela e 25 mm na impressão.
-- Onde o logo não cabe — foto de perfil, ícone de app, aba do navegador —, use o símbolo Grade Viva sozinho.
+- **Logo oficial: "Marca-texto"** — a palavra "meets" em minúsculas, em League Spartan ExtraBold, com um grifo azul por trás da metade de baixo das letras, como quem marca na agenda o evento que quer ir. Definido em dezembro de 2026.
+- O nome aparece **sempre assim**: numa linha só e com o grifo. O grifo é sempre azul #2E4BFF e nunca passa na frente das letras.
+- Uma versão para cada fundo: letras em Ink e grifo a 40% sobre Sand (padrão) e sobre branco; letras em branco e grifo a 100% sobre Ink e sobre Azul profundo. Nunca sobre o azul #2E4BFF, porque o grifo some.
+- Área de proteção: a altura do "m" livre em todos os lados. Largura mínima de 80 px na tela e 20 mm na impressão.
+- Onde o logo não cabe — foto de perfil, ícone de app, aba do navegador —, use a versão reduzida: o **"m" grifado**.
 
 ### Símbolo Grade Viva
 
+- É o símbolo do sistema visual: monta calendários, padrões, crachás e merch. O desenho não mudou com o nome novo; ele só deixou de fazer parte do logo.
 - Moldura arredondada em contorno na cor de contraste, dois pinos no topo, três células azuis a 40%, uma linha fina descendo até o nó e o nó em #2E4BFF, sempre 100% opaco.
 - Exceção documentada: no estilo preenchido, as células viram recortes na cor do fundo.
 - Nunca aplique o símbolo sobre #2E4BFF — o nó desaparece. Use Azul profundo.
@@ -85,7 +87,7 @@ O Brand Book traz exemplos lado a lado de *como falamos* e *como não falamos* e
 
 | Cor | HEX | Onde usa |
 | --- | --- | --- |
-| Azul | `#2E4BFF` | Ação: links, botões, selo, nó do ícone |
+| Azul | `#2E4BFF` | Ação: links, botões, selo, nó do ícone, grifo do logo |
 | Azul profundo | `#0305C6` | Fundos cheios de destaque e peças impressas |
 | Ink | `#0B0B0F` | Texto e fundos escuros |
 | Sand | `#F7F3EA` | Fundo padrão de tudo |
@@ -103,7 +105,7 @@ A paleta não tem vermelho, verde nem amarelo. Contrastes conferidos estão na s
 
 - A linguagem **social** é a base de tudo: fundo liso, selo circular azul ou ink no topo, botão circular de seta e rabisco azul no canto.
 - A linguagem **técnica** (grade de pontos, cantos de câmera, texto de terminal) entra como tempero: no máximo um elemento por peça no digital, com mais liberdade em palco, backdrop, cordão, camisetas e bottons.
-- **Teste de reconhecimento:** tampando o logo e o @, a peça ainda precisa ser da Tech Date — creme e azul, selo redondo, título em League Spartan, dado em mono, seta azul e rabisco no canto.
+- **Teste de reconhecimento:** tampando o logo e o @, a peça ainda precisa ser da Meets — creme e azul, selo redondo, título em League Spartan, dado em mono, seta azul e rabisco no canto.
 
 ## Os documentos da marca
 
@@ -115,14 +117,15 @@ A paleta não tem vermelho, verde nem amarelo. Contrastes conferidos estão na s
 
 ## Exemplos são fictícios
 
-Para mostrar a marca funcionando, os documentos usam pessoas, parceiros, eventos, comunidades, perfis, sites e e-mails inventados — Ana Ferreira, NEXA, Órbita, Baobá Labs, Encontro Nordeste Dev, Código Sertão, @techdatebr, techdate.com.br, entre outros. Nada disso representa parcerias, pessoas ou endereços reais.
+Para mostrar a marca funcionando, os documentos usam pessoas, parceiros, eventos, comunidades, perfis, sites e e-mails inventados — Ana Ferreira, NEXA, Órbita, Baobá Labs, Encontro Nordeste Dev, Código Sertão, meetsbrasil.com.br, entre outros. Nada disso representa parcerias, pessoas ou endereços reais. A exceção é o @meetsbrasil, que é o perfil oficial da marca.
 
 ## Em aberto
 
-- **@ oficial nas redes.** As peças usam @techdatebr apenas como ilustração.
-- **Arquivos finais do logo** em SVG e PNG, nas quatro versões de fundo.
+- **Domínio.** meetsbrasil.com.br aparece nas peças como exemplo: falta confirmar se está livre.
+- **Registro da marca.** Falta consultar o nome Meets no INPI.
+- **Arquivos do logo para gráfica** em PNG e PDF. O SVG, já em curvas, pode ser copiado na seção 06 do Brand Book.
 - **Modelos editáveis** (Canva ou Figma) de posts, stories e crachás.
 
 ## Direitos de uso
 
-Nome, logo, símbolo Grade Viva, ícones, elementos gráficos, peças e textos são da Tech Date e não podem ser usados, copiados, adaptados ou redistribuídos sem autorização por escrito. Condições completas em [LICENSE.md](LICENSE.md).
+Nome, logo, símbolo Grade Viva, ícones, elementos gráficos, peças e textos são da Meets e não podem ser usados, copiados, adaptados ou redistribuídos sem autorização por escrito. Condições completas em [LICENSE.md](LICENSE.md).

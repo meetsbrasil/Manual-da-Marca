@@ -1,8 +1,8 @@
-# Tech Date · Manual da marca
+# Meets · Manual da marca
 
-Site estático com os dois documentos da identidade visual da **Tech Date** — a agenda de eventos de tecnologia, inovação e empreendedorismo do Brasil.
+Site estático com os dois documentos da identidade visual da **Meets** — a agenda de eventos de tecnologia, inovação e empreendedorismo do Brasil.
 
-> © 2026 Tech Date. Todos os direitos reservados. Repositório público **apenas para consulta** — veja [LICENSE.md](LICENSE.md).
+> © 2026 Meets. Todos os direitos reservados. Repositório público **apenas para consulta** — veja [LICENSE.md](LICENSE.md).
 
 | Arquivo | Conteúdo |
 | --- | --- |
@@ -16,7 +16,7 @@ Cada HTML é independente: o CSS e o JavaScript ficam dentro dele. As fontes vê
 
 ## Direitos de uso
 
-Este repositório é público para facilitar a consulta, não para liberar o uso da marca. O nome Tech Date, o logo, o símbolo Grade Viva, os ícones, os elementos gráficos, as peças, os textos e o código são da Tech Date e não podem ser usados, copiados, adaptados ou redistribuídos sem autorização por escrito. Condições completas em [LICENSE.md](LICENSE.md).
+Este repositório é público para facilitar a consulta, não para liberar o uso da marca. O nome Meets, o logo, o símbolo Grade Viva, os ícones, os elementos gráficos, as peças, os textos e o código são da Meets e não podem ser usados, copiados, adaptados ou redistribuídos sem autorização por escrito. Condições completas em [LICENSE.md](LICENSE.md).
 
 Pessoas, parceiros, eventos, comunidades, perfis, sites e e-mails que aparecem nos exemplos são fictícios, criados só para mostrar como a marca se comporta.
 
