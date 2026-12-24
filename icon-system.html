@@ -91,6 +91,9 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 76px;
   background: var(--sand);
+  /* com o celular deitado, o iPhone aumenta alguns textos por conta própria; assim não */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 body {
   margin: 0;
@@ -143,7 +146,8 @@ a {
 .wrap {
   max-width: 1200px;
   margin-inline: auto;
-  padding-inline: clamp(16px, 4vw, 48px);
+  /* com o celular deitado, a margem cresce para o texto não ficar atrás do recorte da câmera */
+  padding-inline: max(clamp(16px, 4vw, 48px), env(safe-area-inset-left, 0px));
 }
 .sec {
   position: relative;
@@ -349,6 +353,12 @@ a {
   width: 100%;
   height: 100%;
   overflow: visible;
+}
+
+/* o símbolo é quadrado, então a altura sai da própria largura. Com altura em %, o iPhone
+   desenha com 150 px e o símbolo desce para fora do lugar. Nos QR codes é a mesma regra. */
+.gv svg {
+  height: auto;
 }
 
 /* logo oficial: a palavra "meets" com o grifo de marca-texto atrás.
