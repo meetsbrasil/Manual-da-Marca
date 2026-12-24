@@ -16,7 +16,7 @@ A plataforma junta numa agenda só o que hoje está espalhado em grupos de Whats
 
 **Para quem:** estudantes e iniciantes, quem está mudando de carreira, organizadores de eventos e comunidades, empresas e parceiros.
 
-**O que entra na agenda:** eventos (meetups, conferências e feiras, presenciais ou online), cursos (trilhas, bolsas e formações, com prioridade às gratuitas), vagas (estágio, júnior e primeiras oportunidades), comunidades, hackathons e oportunidades (programas, prêmios, editais e chamadas abertas).
+**O que entra na agenda:** eventos (meetups, conferências e feiras, presenciais ou online), cursos (trilhas, bolsas e formações, com prioridade às gratuitas), comunidades, hackathons e oportunidades (programas, prêmios, editais e chamadas abertas).
 
 ## Nome
 
@@ -27,7 +27,7 @@ A plataforma junta numa agenda só o que hoje está espalhado em grupos de Whats
 ## Propósito, missão e visão
 
 - **Propósito:** nenhuma oportunidade perdida por falta de informação.
-- **Missão:** reunir, conferir e traduzir tudo o que acontece no ecossistema tech brasileiro — eventos, cursos, vagas, comunidades e hackathons — num só lugar, em linguagem simples, para gente de qualquer canto do país.
+- **Missão:** reunir, conferir e traduzir tudo o que acontece no ecossistema tech brasileiro — eventos, cursos, comunidades e hackathons — num só lugar, em linguagem simples, para gente de qualquer canto do país.
 - **Visão:** ser a primeira coisa que alguém abre quando decide crescer na tecnologia no Brasil.
 
 ## Valores
@@ -40,7 +40,7 @@ A plataforma junta numa agenda só o que hoje está espalhado em grupos de Whats
 
 ## Posicionamento
 
-Para **quem quer entrar ou crescer na tecnologia no Brasil**, a Meets é **a agenda que junta eventos, cursos, vagas e comunidades num lugar só**. Diferente de grupos soltos e portais de empresa, a gente **confere cada informação e explica tudo em linguagem simples**.
+Para **quem quer entrar ou crescer na tecnologia no Brasil**, a Meets é **a agenda que junta eventos, cursos e comunidades num lugar só**. Diferente de grupos soltos e portais de empresa, a gente **confere cada informação e explica tudo em linguagem simples**.
 
 | A Meets é | A Meets não é |
 | --- | --- |
@@ -111,7 +111,7 @@ A paleta não tem vermelho, verde nem amarelo. Contrastes conferidos estão na s
 | Documento | O que traz |
 | --- | --- |
 | [`index.html`](index.html) · Brand Book | Estratégia, tom de voz, logo, cores, tipografia, ícone, sistema visual, posts, stories, destaques, feed, embaixadores, parceiros, eventos físicos e merchandising |
-| [`icon-system.html`](icon-system.html) · Icon & Visual System | Processo do símbolo, matriz de variações, 12 ícones de categoria, combinações de cor aprovadas e proibidas e a biblioteca de elementos gráficos |
+| [`icon-system.html`](icon-system.html) · Icon & Visual System | Processo do símbolo, matriz de variações, 11 ícones de categoria, combinações de cor aprovadas e proibidas e a biblioteca de elementos gráficos |
 | [`DESIGN.md`](DESIGN.md) | Cores, tipografia, espaçamentos e componentes em formato de tokens, para usar em código e em ferramentas de design |
 
 ## Exemplos são fictícios

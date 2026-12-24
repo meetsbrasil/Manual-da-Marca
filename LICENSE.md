@@ -7,7 +7,7 @@ Este repositório é público **apenas para consulta**. O material não tem lice
 ## O que está protegido
 
 - O nome **Meets**, o logo com o grifo, a versão reduzida (o "m" grifado) e o símbolo **Grade Viva**.
-- Os 12 ícones de categoria, os elementos gráficos (L1 a S4), os rabiscos, os padrões e as demais peças desenhadas.
+- Os 11 ícones de categoria, os elementos gráficos (L1 a S4), os rabiscos, os padrões e as demais peças desenhadas.
 - Os textos, exemplos, layouts e mockups dos documentos.
 - O código dos arquivos `index.html` e `icon-system.html` e o conteúdo de `BRAND.md`, `DESIGN.md` e `README.md`.
 

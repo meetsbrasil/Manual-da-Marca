@@ -522,7 +522,7 @@ Sistema de design da Meets para interfaces (site, plataforma, e-mail), redes soc
 
 ## Overview
 
-A Meets é a agenda do ecossistema tech brasileiro: eventos, cursos, vagas, comunidades e hackathons, conferidos e reunidos num só lugar. O design traduz isso numa ideia só, **a grade viva**: uma agenda organizada (células azuis a 40%) com algo sempre acontecendo agora (um nó azul sólido). Essa ideia está no símbolo, nos calendários, nos marcadores de progresso e até na estampa das camisetas. O logo conta a mesma história com outro gesto: o nome grifado de marca-texto, como quem marca na agenda o evento que quer ir.
+A Meets é a agenda do ecossistema tech brasileiro: eventos, cursos, comunidades e hackathons, conferidos e reunidos num só lugar. O design traduz isso numa ideia só, **a grade viva**: uma agenda organizada (células azuis a 40%) com algo sempre acontecendo agora (um nó azul sólido). Essa ideia está no símbolo, nos calendários, nos marcadores de progresso e até na estampa das camisetas. O logo conta a mesma história com outro gesto: o nome grifado de marca-texto, como quem marca na agenda o evento que quer ir.
 
 A interface é clara, comunitária e direta. O fundo padrão é **Sand** (`{colors.sand}`), um creme quente no lugar do branco puro. O **Azul** (`{colors.primary}`) é a única cor de ação. Títulos em **League Spartan**, pesados e com espaçamento negativo, dão presença; **Inter** carrega a leitura; **JetBrains Mono** marca tudo o que é dado — datas, horários, locais, categorias, preços — com um sotaque pontual de código.
 
@@ -796,7 +796,7 @@ Em 24px ou menos, use a versão **tamanho pequeno**: moldura 39 × 38 com traço
 
 **`button-arrow`** — A assinatura de ação da marca: círculo Azul de 52px com uma seta branca (ícone de 22px, traço 1,8). Um por peça ou por cartão. Nas peças sociais, fica embaixo à esquerda, alinhado à margem, com 135px de diâmetro no canvas de 1080px. Pressionado: `{component.button-arrow-pressed}`.
 
-**`button-primary`** — Pílula Azul com texto branco em `{typography.button-md}`, 48px de altura e padding 14px × 22px. Pode levar uma seta de 18px à direita. O texto diz exatamente o que acontece ("Garantir minha vaga", "Ver a agenda de outubro"). Pressionado: `{component.button-primary-pressed}`. Um botão primário por tela.
+**`button-primary`** — Pílula Azul com texto branco em `{typography.button-md}`, 48px de altura e padding 14px × 22px. Pode levar uma seta de 18px à direita. O texto diz exatamente o que acontece ("Garantir meu lugar", "Ver a agenda de outubro"). Pressionado: `{component.button-primary-pressed}`. Um botão primário por tela.
 
 **`button-secondary`** — Pílula branca com borda 1px `{colors.hairline}` e texto Ink, 44px de altura. Usada para ações de apoio ("Copiar legenda", "Seções"). Em fundo escuro, use **`button-on-dark`**: fundo branco a 8%, borda `{colors.hairline-on-dark}` e texto branco.
 
@@ -874,7 +874,7 @@ Fora de listas filtradas por categoria, o cartão leva um `{component.seal-categ
 - Mantenha as células do símbolo sempre Azul a 40% e o nó sempre Azul 100%, em qualquer fundo.
 - Aplique o rabisco sempre em Azul, saindo de um canto, sem cobrir texto.
 - Deixe livre em volta do logo pelo menos a altura do "m".
-- Sinalize conteúdo pago ("parceria paga") e mostre a faixa salarial em toda vaga.
+- Sinalize conteúdo pago ("parceria paga").
 - Faça o teste de reconhecimento em qualquer peça nova: sem o logo, ainda parece Meets?
 
 ### Don't
@@ -906,7 +906,6 @@ Fora de listas filtradas por categoria, o cartão leva um `{component.seal-categ
 | Categoria | Ícone | Uso |
 |---|---|---|
 | Eventos | calendário com nó | Meetups, conferências, feiras; destaque "Agenda" |
-| Vagas | maleta | Estágio, júnior, primeiras oportunidades |
 | Cursos | capelo | Trilhas, bolsas, formações |
 | Comunidade | duas pessoas | Grupos e meetups recorrentes |
 | Tecnologia | notebook com prompt | Ferramentas e temas |
@@ -964,20 +963,20 @@ O Icon & Visual System tem uma matriz de **6 estilos × 6 combinações de cor**
 | 8 | Rabisco | Canto oposto ao botão, saindo da borda (cerca de 540 × 370px), traço de ≈6px |
 
 - **Fundos:** Sand, Branco, Ink ou Azul profundo, sempre lisos.
-- **Formatos recorrentes:** Evento · Oportunidades da semana (lista com pílulas "Bolsa", "Estágio", "Curso") · Calendário do mês (grade 7 × 5, dias com evento em círculo Azul) · Vaga (tags + faixa salarial obrigatória) · Carrossel educativo (5 cards: capa, três dicas numeradas 01–03, fechamento com chamada; contador "1/5") · Comunidade (três números) · Embaixador(a) (avatar com anel Azul + citação) · Parceiro (etiqueta "parceria paga" + cupom em pílula branca) · Post de marca.
+- **Formatos recorrentes:** Evento · Oportunidades da semana (lista com pílulas "Bolsa", "Edital", "Curso") · Calendário do mês (grade 7 × 5, dias com evento em círculo Azul) · Curso (tags + preço em destaque) · Carrossel educativo (5 cards: capa, três dicas numeradas 01–03, fechamento com chamada; contador "1/5") · Comunidade (três números) · Embaixador(a) (avatar com anel Azul + citação) · Parceiro (etiqueta "parceria paga" + cupom em pílula branca) · Post de marca.
 - **Legenda:** gancho curto, depois o essencial (data, local, preço), a chamada para ação e 2 ou 3 hashtags.
 
 ### Story (1080 × 1920px)
 
 - **Área segura:** 250px livres em cima e embaixo.
 - **Tipografia:** título `{typography.story-title}`, corpo em Inter ≈46px, tag em mono ≈38px; selo de 150px.
-- **Figurinhas (`{component.story-sticker}`):** cartão branco com raio de ≈54px e sombra suave. Enquete (barras em pílula, opção vencedora em Azul) · contagem regressiva (três blocos Sand com números Azuis + botão "Lembrar") · vaga · caixinha de perguntas (topo Azul) · cupom (pílula branca com o código em mono).
+- **Figurinhas (`{component.story-sticker}`):** cartão branco com raio de ≈54px e sombra suave. Enquete (barras em pílula, opção vencedora em Azul) · contagem regressiva (três blocos Sand com números Azuis + botão "Lembrar") · inscrição com prazo · caixinha de perguntas (topo Azul) · cupom (pílula branca com o código em mono).
 - **Link:** `{component.link-sticker}`.
 - **Agenda da semana:** lista de dias em blocos de data; o destaque da semana vira círculo.
 
 ### Destaques
 
-Arquivo de story em Sand com um círculo de 660px no centro (`{component.highlight-cover}`); ícone branco ocupando 44% do círculo. Cores em sequência Azul → Ink → Branco (`-light`, com ícone Azul). Nome com uma palavra só: Agenda, Vagas, Cursos, Comunidade, Hackathons, Cupons, Embaixadores, Parceiros.
+Arquivo de story em Sand com um círculo de 660px no centro (`{component.highlight-cover}`); ícone branco ocupando 44% do círculo. Cores em sequência Azul → Ink → Branco (`-light`, com ícone Azul). Nome com uma palavra só: Agenda, Cursos, Comunidade, Hackathons, Cupons, Embaixadores, Parceiros.
 
 ### Perfil
 
@@ -1020,7 +1019,7 @@ O tom de voz — o jeito como a marca escreve — faz parte do design. Na interf
 
 | Situação | Assim | Não assim |
 |---|---|---|
-| Botão principal | "Garantir minha vaga" · "Ver a agenda de outubro" | "Clique aqui" · "Saiba mais" |
+| Botão principal | "Garantir meu lugar" · "Ver a agenda de outubro" | "Clique aqui" · "Saiba mais" |
 | Confirmação | "Evento salvo" · "Copiado" | "Operação realizada com sucesso" |
 | Erro | "Não deu para salvar. Confira sua conexão e tente de novo." | "Erro 500" · "Algo deu errado" |
 | Tela vazia | "Nada marcado para esse dia ainda. Que tal ver a semana inteira?" | "Nenhum resultado encontrado" |
@@ -1029,6 +1028,41 @@ O tom de voz — o jeito como a marca escreve — faz parte do design. Na interf
 
 **Palavras que usamos:** bora, cola, tá rolando, salva a data, comunidade, trilha, primeiro passo, de graça.
 **Palavras que evitamos:** disruptivo, sinergia, alavancar, ninja, rockstar, imperdível, game changer.
+
+## Motion
+
+O movimento da Meets sai da própria marca, em três gestos:
+
+- **Grifar:** o marca-texto passa atrás do nome e das frases importantes, da esquerda para a direita.
+- **Desenhar:** ícones e rabiscos se riscam na tela, como feitos à mão.
+- **Acender:** o nó azul chega por último, porque é ele que mostra o que está acontecendo agora.
+
+### Tempos e curvas
+
+| Token | Valor | Onde usar |
+|---|---|---|
+| `--dur-press` | 160ms | Toque em botão, que encolhe para 96% |
+| `--dur-ui` | 240ms | Menu fechando, nome da seção na barra e troca de documento |
+| `--dur-enter` | 600ms (480ms no celular) | Bloco que entra na tela |
+| `--dur-draw` | 800ms (640ms no celular) | Grifo passando atrás do logo |
+| `--ease-out` | `cubic-bezier(0.23, 1, 0.32, 1)` | Entradas e saídas |
+| `--ease-in-out` | `cubic-bezier(0.77, 0, 0.175, 1)` | Grifos, traços e o que muda de lugar |
+| `--ease-drawer` | `cubic-bezier(0.32, 0.72, 0, 1)` | Menu em gaveta abrindo (440ms) |
+| `--ease-spring` | `cubic-bezier(0.34, 1.56, 0.64, 1)` | Peças pequenas: selos, números e o nó |
+
+Trocas de cor continuam em 150ms, e o aviso de "copiado", em 200ms.
+
+### Regras
+
+- Cada bloco entra uma vez só, quando aparece na tela. Rolar de volta não repete a entrada.
+- Num salto longo pelo menu, o que fica no caminho aparece pronto. Só o destino entra com movimento.
+- Itens de um grupo entram em fila, e a fila inteira cabe em meio segundo.
+- No logo, quem se move é o grifo. As letras nunca esticam, giram nem mudam de cor.
+- O nó azul é sempre 100% opaco: ele acende de uma vez, e o pulso é um anel em volta.
+- Nada se repete sem parar: pulsos e cursores param em até 5 segundos.
+- Efeito ao passar o mouse só existe onde há mouse (`@media (hover: hover) and (pointer: fine)`).
+- Anime posição, tamanho, giro, opacidade, cor, recorte e traço. Nunca largura, altura ou margem: o texto em volta não pode pular.
+- Com "reduzir movimento" ligado, na impressão ou sem JavaScript, tudo aparece pronto.
 
 ## Responsive Behavior
 
@@ -1089,6 +1123,6 @@ O tom de voz — o jeito como a marca escreve — faz parte do design. Na interf
 - **Domínio e registro da marca.** O @ oficial é @meetsbrasil. O endereço meetsbrasil.com.br aparece nas peças como exemplo: falta confirmar se o domínio está livre e consultar o nome no INPI.
 - **Sem cores de estado.** A paleta não tem vermelho, verde ou amarelo. Proposta até haver decisão: sucesso em Azul com ícone check; erro em Ink com ícone "x" e mensagem que explica como resolver; atenção com `{component.tag-ink}`. Criar cores semânticas quebra a regra das cinco cores e precisa de aprovação.
 - **Modo escuro de interface não definido.** As seções Ink e Azul profundo e os tokens `-on-dark` são o ponto de partida.
-- **Movimento sem tokens.** O site do manual usa 150ms em trocas de cor, 200ms no aviso e 280ms na gaveta, com `ease`, e respeita `prefers-reduced-motion`.
+- **Movimento da plataforma.** Os gestos, os tempos e as curvas estão definidos em "Motion" e aplicados no site do manual. Faltam exemplos para a plataforma: troca de tela, carregamento e erro.
 - **Formulários, calendário da plataforma e cartão de evento** são derivados deste documento; ainda não existem no Brand Book.
 - **Fotografia, ilustração e gráficos de dados** não foram definidos; os exemplos usam avatares com iniciais e nenhuma foto.
