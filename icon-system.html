@@ -3052,7 +3052,7 @@ body {
   .pn > div,
   .profile,
   .month,
-  .evo,
+  .naming,
   .decision,
   .unify,
   .final,
@@ -3169,8 +3169,8 @@ body {
         <section class="final" aria-label="Decisão final">
           <div class="wrap">
             <span class="gvbox"><i data-gv="outline" data-f="#2E4BFF"></i></span>
-            <div><p class="k">Decisão final</p><b>Grade Viva continua sendo o símbolo oficial.</b><p>O nome mudou para Meets, o desenho não. O símbolo saiu de dentro do logo e segue nos calendários, nos padrões e nas peças de evento; na foto de perfil e no ícone de app, quem assina é o “m” grifado. As outras sete direções abaixo ficam registradas como histórico do processo — não são opções em aberto.</p></div>
-            <span class="chip">mantido · dez/2026</span>
+            <div><p class="k">Decisão final</p><b>Grade Viva é o símbolo oficial.</b><p>Ele aparece nos calendários, nos padrões e nas peças de evento; na foto de perfil e no ícone de app, quem assina é o “m” grifado. As outras sete direções abaixo ficam registradas como histórico do processo — não são opções em aberto.</p></div>
+            <span class="chip">aprovado · dez/2026</span>
           </div>
         </section>
 
@@ -3184,7 +3184,7 @@ body {
             </div>
             <div class="dirs">
               <article class="dir win"><div class="art"><span class="chip">decisão final</span><span class="lt">A</span><i data-gv="outline" data-f="#FFFFFF"></i></div>
-                <div class="tx"><b>Grade Viva</b><p>Um calendário de parede com três dias organizados e um nó azul: sempre tem algo acontecendo agora.</p><p class="why">Escolhido: une agenda e movimento, funciona sem o nome e já vivia no logo da época.</p></div></article>
+                <div class="tx"><b>Grade Viva</b><p>Um calendário de parede com três dias organizados e um nó azul: sempre tem algo acontecendo agora.</p><p class="why">Escolhido: une agenda e movimento e funciona sem o nome do lado.</p></div></article>
               <article class="dir"><div class="art"><span class="chip">histórico</span><span class="lt">B</span>
                 <svg viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 30 14 60l26 30M80 30l26 30-26 30" stroke="#0B0B0F" stroke-width="7"/><path d="M34 60h14l7-16 10 32 7-16h14" stroke="#2E4BFF" stroke-width="5"/></svg></div>
                 <div class="tx"><b>Colchete-Pulso</b><p>Os sinais &lt; &gt; do código abraçando um pulso de batimento: tecnologia com vida.</p><p class="why">Ficou no histórico: fala de código, mas não de agenda.</p></div></article>
@@ -3648,15 +3648,8 @@ body {
   LOGO.m = LOGO.nome.slice(0, LOGO.nome.indexOf("Z") + 1); /* só a primeira letra */
 
   /* data-wm: "a" (logo), "nome" (só as letras), "grifo" (só o traço), "m" (versão reduzida),
-     "app" (ícone de app), "mini" (aba do navegador, de 16 a 32 px) e
-     "techdate" (logo anterior, usado só na história da marca) */
+     "app" (ícone de app) e "mini" (aba do navegador, de 16 a 32 px) */
   function logo(v) {
-    if (v === "techdate")
-      return (
-        '<span class="tg">&lt;tech&gt;</span><span class="mn">d<i class="ga"><svg viewBox="0 0 52 52" aria-hidden="true">' +
-        gOut("currentColor") +
-        "</svg></i>te</span>"
-      );
     var icon = v === "app" || v === "mini",
       small = icon || v === "m",
       art =
@@ -3731,7 +3724,7 @@ body {
       el.classList.add("wm");
       if (v !== "a") el.classList.add("wm--" + v);
       el.setAttribute("role", "img");
-      el.setAttribute("aria-label", v === "techdate" ? "Tech Date (logo anterior)" : "Meets");
+      el.setAttribute("aria-label", "Meets");
       el.innerHTML = logo(v);
     });
   }

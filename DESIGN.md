@@ -576,7 +576,7 @@ Toda variação sai de uma das cinco cores com transparência. Os valores sólid
 | `{colors.ink-raised}` | #1F1F22 | Branco 8% sobre Ink | Painéis e botões dentro de seções Ink |
 | `{colors.deep-raised}` | #1719CB | Branco 8% sobre Azul profundo | Painéis dentro de seções Azul profundo |
 
-> **Ajuste de acessibilidade.** As legendas usam **Ink 62%** (5,4:1 sobre Sand) e **Branco 70%** (5,8:1 sobre Azul profundo), no site e neste documento. Não clareie além disso: com Ink 54% e Branco 55%, como era antes da v2.0, o texto pequeno fica abaixo do mínimo WCAG AA (4,1:1 e 3,9:1).
+> **Ajuste de acessibilidade.** As legendas usam **Ink 62%** (5,4:1 sobre Sand) e **Branco 70%** (5,8:1 sobre Azul profundo), no site e neste documento. Não clareie além disso: com Ink 54% e Branco 55%, o texto pequeno fica abaixo do mínimo WCAG AA (4,1:1 e 3,9:1).
 
 ### Contraste
 

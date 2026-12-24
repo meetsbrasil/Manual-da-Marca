@@ -1779,39 +1779,6 @@ body {
    ----------------------------------------------------------------------------- */
 
 /* ---------- brand book: capa → valores ---------- */
-/* logo anterior (Tech Date), só na linha do tempo da seção 01 */
-.wm--techdate {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
-  font-family: var(--fd);
-  font-weight: 800;
-  line-height: 1;
-  color: var(--blue);
-}
-.wm--techdate .tg {
-  margin: 0 0 0.02em 0.02em;
-  font-size: 0.52em;
-  font-weight: 700;
-  line-height: 0.8;
-  letter-spacing: -0.005em;
-}
-.wm--techdate .mn {
-  line-height: 0.78;
-  letter-spacing: -0.012em;
-  white-space: nowrap;
-}
-.wm--techdate .ga {
-  display: inline-block;
-  width: 0.571em;
-  height: 0.571em;
-  margin: 0 0.033em 0 0.026em;
-  vertical-align: -0.031em;
-}
-.wm--techdate .ga svg {
-  width: 100%;
-  height: 100%;
-}
 .cover {
   padding-block: clamp(28px, 4vw, 48px) clamp(56px, 8vw, 96px);
   overflow: hidden;
@@ -2023,38 +1990,25 @@ body {
     grid-template-columns: 1fr;
   }
 }
-.evo {
+.naming {
   container-type: inline-size;
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  grid-template-columns: auto minmax(0, 1fr);
   align-items: center;
-  gap: clamp(16px, 3vw, 40px);
+  gap: clamp(24px, 6vw, 88px);
   background: var(--sand);
   border-radius: 24px;
   padding: clamp(24px, 4vw, 48px);
 }
-.evo .side {
-  display: grid;
-  gap: 14px;
-  justify-items: start;
-}
-.evo .side .wm {
+.naming .wm {
   --s: clamp(73px, 10.7cqw, 103px);
 }
-.evo .side .wm--techdate {
-  --s: clamp(44px, 6.43cqw, 62px);
-}
-.evo .arrow {
-  width: 56px;
-  height: 56px;
-  font-size: 24px;
+.naming .lede {
+  margin-top: 12px;
 }
 @media (max-width: 760px) {
-  .evo {
+  .naming {
     grid-template-columns: 1fr;
-  }
-  .evo .arrow {
-    transform: rotate(90deg);
   }
 }
 .aud {
@@ -6327,7 +6281,7 @@ body {
   .pn > div,
   .profile,
   .month,
-  .evo,
+  .naming,
   .decision,
   .unify,
   .final,
@@ -6450,7 +6404,7 @@ body {
         <!-- CAPA -->
         <section class="cover" id="capa">
           <div class="wrap">
-            <div class="meta-row"><span><b>Brand Book</b> · documento 1 de 2</span><span>v2.0 · dezembro de 2026</span><span>antes: Tech Date</span></div>
+            <div class="meta-row"><span><b>Brand Book</b> · documento 1 de 2</span><span>v2.0 · dezembro de 2026</span><span>logo: Marca-texto</span></div>
             <div class="cover-grid">
               <div>
                 <h1 class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Meets: Brand Book</h1>
@@ -6497,12 +6451,13 @@ body {
               </div>
             </div>
 
-            <div class="evo sub">
-              <div class="side"><span class="cap">de setembro a dezembro de 2026</span><span data-wm="techdate"></span></div>
-              <span class="cta arrow"><i data-i="arrow"></i></span>
-              <div class="side"><span class="cap">a partir de dezembro de 2026</span><span data-wm="a"></span></div>
+            <div class="naming sub">
+              <span data-wm="a"></span>
+              <div>
+                <p class="h4 blue">O nome</p>
+                <p class="lede">Em inglês, <b>meet</b> é encontrar, e <b>meets</b> são os <b>encontros</b>. É o que a plataforma entrega: o próximo meetup, a próxima conferência, a próxima comunidade. Um nome curto, de uma palavra só, que funciona em português e em inglês.</p>
+              </div>
             </div>
-            <p class="body" style="margin-top:18px">Mudou o nome, ficou a essência. Em inglês, <b>meet</b> é encontrar, e <b>meets</b> são os <b>encontros</b>. É o que a plataforma entrega: o próximo meetup, a próxima conferência, a próxima comunidade. Um nome curto, de uma palavra só, que funciona em português e em inglês. Antes de Tech Date, a marca se chamava Calendário Tech.</p>
           </div>
         </section>
 
@@ -6806,7 +6761,7 @@ body {
             <div class="sh">
               <p class="eyebrow"><span class="n">09</span>Apresentação do ícone</p>
               <h2 class="h2">Grade Viva: uma agenda com algo sempre acontecendo.</h2>
-              <p class="lede">O símbolo é o mesmo desde o Calendário Tech. Ele não depende do nome escrito, então atravessou mais uma mudança sem nenhum ajuste: saiu de dentro do logo e segue nos calendários, nos padrões e nas peças de evento.</p>
+              <p class="lede">O símbolo não precisa do nome escrito do lado para ser reconhecido. Ele aparece nos calendários, nos padrões e nas peças de evento, sempre com o mesmo desenho.</p>
             </div>
             <div class="anat">
               <svg viewBox="0 0 520 420" role="img" aria-label="Anatomia do ícone Grade Viva com cinco partes numeradas">
@@ -7089,7 +7044,7 @@ body {
                   <div class="rowg mt3"><i></i><i></i><i></i><i></i><i></i><i class="n"></i></div>
                   <div class="bot"><span class="cta"><i data-i="arrow"></i></span><span class="hd">@meetsbrasil</span></div>
                 </div></div>
-                <figcaption><span class="ty">Bônus · Post de marca</span><span><b>meetsbrasil</b> Tech Date agora é Meets. Mudou o nome, ficou o jeito: continuamos juntando eventos, cursos, vagas e comunidades num lugar só. Tem sempre gente se encontrando, e a gente te mostra onde. Bora?</span><span class="hs">#Meets</span></figcaption>
+                <figcaption><span class="ty">Bônus · Post de marca</span><span><b>meetsbrasil</b> A Meets junta eventos, cursos, vagas e comunidades num lugar só. Tem sempre gente se encontrando, e a gente te mostra onde. Bora?</span><span class="hs">#Meets</span></figcaption>
               </figure>
             </div>
           </div>
@@ -7766,15 +7721,8 @@ body {
   LOGO.m = LOGO.nome.slice(0, LOGO.nome.indexOf("Z") + 1); /* só a primeira letra */
 
   /* data-wm: "a" (logo), "nome" (só as letras), "grifo" (só o traço), "m" (versão reduzida),
-     "app" (ícone de app), "mini" (aba do navegador, de 16 a 32 px) e
-     "techdate" (logo anterior, usado só na história da marca) */
+     "app" (ícone de app) e "mini" (aba do navegador, de 16 a 32 px) */
   function logo(v) {
-    if (v === "techdate")
-      return (
-        '<span class="tg">&lt;tech&gt;</span><span class="mn">d<i class="ga"><svg viewBox="0 0 52 52" aria-hidden="true">' +
-        gOut("currentColor") +
-        "</svg></i>te</span>"
-      );
     var icon = v === "app" || v === "mini",
       small = icon || v === "m",
       art =
@@ -7849,7 +7797,7 @@ body {
       el.classList.add("wm");
       if (v !== "a") el.classList.add("wm--" + v);
       el.setAttribute("role", "img");
-      el.setAttribute("aria-label", v === "techdate" ? "Tech Date (logo anterior)" : "Meets");
+      el.setAttribute("aria-label", "Meets");
       el.innerHTML = logo(v);
     });
   }

@@ -20,8 +20,7 @@ A plataforma junta numa agenda só o que hoje está espalhado em grupos de Whats
 
 ## Nome
 
-- **Meets** — nome atual, a partir de dezembro de 2026. Antes: Tech Date (setembro a dezembro de 2026) e Calendário Tech (até agosto de 2026).
-- Em inglês, *meet* é encontrar, e *meets* são os **encontros**. É o que a plataforma entrega: o próximo meetup, a próxima conferência, a próxima comunidade.
+- **Meets** — em inglês, *meet* é encontrar, e *meets* são os **encontros**. É o que a plataforma entrega: o próximo meetup, a próxima conferência, a próxima comunidade.
 - No texto, uma palavra só, com inicial maiúscula e no feminino: a Meets, da Meets. Só no logo o nome aparece todo em minúsculas.
 - Perfil oficial nas redes: **@meetsbrasil**.
 
@@ -77,7 +76,7 @@ O Brand Book traz exemplos lado a lado de *como falamos* e *como não falamos* e
 
 ### Símbolo Grade Viva
 
-- É o símbolo do sistema visual: monta calendários, padrões, crachás e merch. O desenho não mudou com o nome novo; ele só deixou de fazer parte do logo.
+- É o símbolo do sistema visual: monta calendários, padrões, crachás e merch. Não faz parte do logo e funciona sem o nome escrito do lado.
 - Moldura arredondada em contorno na cor de contraste, dois pinos no topo, três células azuis a 40%, uma linha fina descendo até o nó e o nó em #2E4BFF, sempre 100% opaco.
 - Exceção documentada: no estilo preenchido, as células viram recortes na cor do fundo.
 - Nunca aplique o símbolo sobre #2E4BFF — o nó desaparece. Use Azul profundo.
