@@ -10,9 +10,12 @@ Site estático com os dois documentos da identidade visual da **Meets** — a ag
 | `icon-system.html` | **Icon & Visual System**: processo do símbolo Grade Viva, matriz de variações, ícones de categoria, combinações de cor e elementos gráficos |
 | `BRAND.md` | Resumo da marca em texto: nome, propósito, valores, tom de voz, logo oficial, cores, tipografia e símbolo |
 | `DESIGN.md` | Os mesmos valores em tokens (cores, tipografia, espaçamentos e componentes), para usar em código e em ferramentas de design |
+| `capa-do-link.png` | Imagem com o logo que aparece quando o link do manual é enviado em mensagens e redes sociais |
 | `LICENSE.md` | Direitos de uso do material |
 
 Cada HTML é independente: o CSS e o JavaScript ficam dentro dele. As fontes vêm do Google Fonts, então a página precisa de internet para aparecer com a tipografia certa.
+
+A prévia do link usa o endereço completo do site. Se ele mudar, atualize as linhas `og:url` e `og:image` no início dos dois HTML.
 
 ## Direitos de uso
 
