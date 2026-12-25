@@ -524,7 +524,7 @@ Sistema de design da Meets para interfaces (site, plataforma, e-mail), redes soc
 
 A Meets é a agenda do ecossistema tech brasileiro: eventos, cursos, comunidades e hackathons, conferidos e reunidos num só lugar. O design traduz isso numa ideia só, **a grade viva**: uma agenda organizada (células azuis a 40%) com algo sempre acontecendo agora (um nó azul sólido). Essa ideia está no símbolo, nos calendários, nos marcadores de progresso e até na estampa das camisetas. O logo conta a mesma história com outro gesto: o nome grifado de marca-texto, como quem marca na agenda o evento que quer ir.
 
-A interface é clara, comunitária e direta. O fundo padrão é **Sand** (`{colors.sand}`), um creme quente no lugar do branco puro. O **Azul** (`{colors.primary}`) é a única cor de ação. Títulos em **League Spartan**, pesados e com espaçamento negativo, dão presença; **Inter** carrega a leitura; **JetBrains Mono** marca tudo o que é dado — datas, horários, locais, categorias, preços — com um sotaque pontual de código.
+A interface é clara, comunitária e direta, porque o objetivo é facilitar a vida de quem procura um evento: quem abre pela primeira vez já sabe onde clicar. O fundo padrão é **Sand** (`{colors.sand}`), um creme quente no lugar do branco puro. O **Azul** (`{colors.primary}`) é a única cor de ação. Títulos em **League Spartan**, pesados e com espaçamento negativo, dão presença; **Inter** carrega a leitura; **JetBrains Mono** marca tudo o que é dado — datas, horários, locais, categorias, preços — com um sotaque pontual de código.
 
 Duas linguagens convivem no sistema:
 
@@ -905,8 +905,8 @@ Fora de listas filtradas por categoria, o cartão leva um `{component.seal-categ
 
 | Categoria | Ícone | Uso |
 |---|---|---|
-| Eventos | calendário com nó | Meetups, conferências, feiras; destaque "Agenda" |
-| Cursos | capelo | Trilhas, bolsas, formações |
+| Eventos | calendário com nó | Meetups, conferências, seminários, feiras; destaque "Agenda" |
+| Cursos | capelo | Minicursos, trilhas, bolsas, formações |
 | Comunidade | duas pessoas | Grupos e meetups recorrentes |
 | Tecnologia | notebook com prompt | Ferramentas e temas |
 | Conteúdo | lâmpada | Guias e carrosséis educativos |

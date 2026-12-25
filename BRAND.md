@@ -1,6 +1,6 @@
 # Meets · Marca
 
-Resumo da identidade da **Meets**, plataforma de divulgação de eventos de tecnologia, inovação e empreendedorismo do Brasil. Os documentos completos estão em [`index.html`](index.html) (Brand Book) e [`icon-system.html`](icon-system.html) (Icon & Visual System); os mesmos valores em formato de tokens estão em [`DESIGN.md`](DESIGN.md).
+Resumo da identidade da **Meets**, plataforma para encontrar eventos de tecnologia, inovação e empreendedorismo no Brasil. Os documentos completos estão em [`index.html`](index.html) (Brand Book) e [`icon-system.html`](icon-system.html) (Icon & Visual System); os mesmos valores em formato de tokens estão em [`DESIGN.md`](DESIGN.md).
 
 > © 2026 Meets. Todos os direitos reservados. Documento público **apenas para consulta** — veja [LICENSE.md](LICENSE.md).
 
@@ -12,11 +12,11 @@ Resumo da identidade da **Meets**, plataforma de divulgação de eventos de tecn
 
 No ecossistema tech brasileiro tem sempre algo acontecendo. A Meets te conta o quê, quando e onde.
 
-A plataforma junta numa agenda só o que hoje está espalhado em grupos de WhatsApp, perfis de comunidade e sites de empresa. A gente encontra, confere e publica — com data, local, preço e link certinhos.
+**Objetivo:** encontrar um evento de tecnologia tem que ser fácil. A Meets é a plataforma feita para isso: junta numa agenda só os eventos de tecnologia, inovação e empreendedorismo que hoje estão espalhados em grupos de WhatsApp, perfis de comunidade e sites de empresa. A gente encontra, confere e publica — com data, local, preço e link certinhos. Você abre, escolhe e vai.
 
 **Para quem:** estudantes e iniciantes, quem está mudando de carreira, organizadores de eventos e comunidades, empresas e parceiros.
 
-**O que entra na agenda:** eventos (meetups, conferências e feiras, presenciais ou online), cursos (trilhas, bolsas e formações, com prioridade às gratuitas), comunidades, hackathons e oportunidades (programas, prêmios, editais e chamadas abertas).
+**O que entra na agenda:** eventos (meetups, conferências, seminários e feiras, presenciais ou online), cursos (minicursos, trilhas, bolsas e formações, de preferência gratuitos), comunidades, hackathons e oportunidades (programas, prêmios, editais e chamadas abertas).
 
 ## Nome
 
@@ -27,7 +27,7 @@ A plataforma junta numa agenda só o que hoje está espalhado em grupos de Whats
 ## Propósito, missão e visão
 
 - **Propósito:** nenhuma oportunidade perdida por falta de informação.
-- **Missão:** reunir, conferir e traduzir tudo o que acontece no ecossistema tech brasileiro — eventos, cursos, comunidades e hackathons — num só lugar, em linguagem simples, para gente de qualquer canto do país.
+- **Missão:** facilitar a vida de quem procura eventos de tecnologia e empreendedorismo: hackathons, minicursos, seminários e encontros de comunidade, conferidos e reunidos num só lugar, em linguagem simples, para gente de qualquer canto do país.
 - **Visão:** ser a primeira coisa que alguém abre quando decide crescer na tecnologia no Brasil.
 
 ## Valores
@@ -40,12 +40,12 @@ A plataforma junta numa agenda só o que hoje está espalhado em grupos de Whats
 
 ## Posicionamento
 
-Para **quem quer entrar ou crescer na tecnologia no Brasil**, a Meets é **a agenda que junta eventos, cursos e comunidades num lugar só**. Diferente de grupos soltos e portais de empresa, a gente **confere cada informação e explica tudo em linguagem simples**.
+Para **quem quer entrar ou crescer na tecnologia no Brasil**, a Meets é **o jeito fácil de encontrar eventos, cursos e comunidades num lugar só**. Diferente de grupos soltos e portais de empresa, a gente **confere cada informação e explica tudo em linguagem simples**.
 
 | A Meets é | A Meets não é |
 | --- | --- |
 | Uma agenda com curadoria: alguém escolheu e conferiu o que está ali | Portal de notícias sobre o mercado de tecnologia |
-| Uma ponte entre comunidade e oportunidade | Plataforma de venda de ingressos |
+| Uma ponte entre comunidade e oportunidade | Bilheteria que aceita qualquer evento |
 | Um guia para quem está começando e não sabe por onde ir | Vitrine de patrocinador disfarçada de conteúdo |
 
 **Personalidade:** se a Meets fosse gente, seria aquela amiga dev que sempre sabe o que está rolando na cidade — e te chama para ir junto. Curiosa, parceira, direta, bem-humorada na medida e confiável.
